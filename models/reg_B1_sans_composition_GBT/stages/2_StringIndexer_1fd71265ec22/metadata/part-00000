@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1797467734944,"sparkVersion":"3.5.1","uid":"StringIndexer_1fd71265ec22","paramMap":{"handleInvalid":"keep","inputCol":"jour_nom","outputCol":"jour_nom_i"},"defaultParamMap":{"stringOrderType":"frequencyDesc","handleInvalid":"error","outputCol":"StringIndexer_1fd71265ec22__output"}}

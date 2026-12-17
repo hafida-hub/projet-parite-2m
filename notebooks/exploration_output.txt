@@ -1,0 +1,155 @@
+26/12/16 23:57:43 WARN Utils: Your hostname, DESKTOP-6CE633C resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/16 23:57:43 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/16 23:57:44 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+=== Nombre de lignes ===
+2731
+
+=== Schéma ===
+root
+ |-- id: integer (nullable = true)
+ |-- titre_support: string (nullable = true)
+ |-- titre: string (nullable = true)
+ |-- programme_id: integer (nullable = true)
+ |-- diffusion_id: integer (nullable = true)
+ |-- diff_heure_prevue: timestamp (nullable = true)
+ |-- publication: date (nullable = true)
+ |-- sur_titre: string (nullable = true)
+ |-- trad_fr: string (nullable = true)
+ |-- heure_diffusion: timestamp (nullable = true)
+ |-- homme: integer (nullable = true)
+ |-- femme: integer (nullable = true)
+ |-- duree_homme: integer (nullable = true)
+ |-- duree_femme: integer (nullable = true)
+ |-- duree: integer (nullable = true)
+ |-- identifiant_2m: integer (nullable = true)
+
+
+=== Aperçu ===
++--------+-------------+-------------+------------+------------+-------------------+-----------+----------------+------------------------------------------------------------------------------------------------------------+-------------------+-----+-----+-----------+-----------+-----+--------------+
+|id      |titre_support|titre        |programme_id|diffusion_id|diff_heure_prevue  |publication|sur_titre       |trad_fr                                                                                                     |heure_diffusion    |homme|femme|duree_homme|duree_femme|duree|identifiant_2m|
++--------+-------------+-------------+------------+------------+-------------------+-----------+----------------+------------------------------------------------------------------------------------------------------------+-------------------+-----+-----+-----------+-----------+-----+--------------+
+|12686568|2M           |Pop Up       |69926       |11445297    |2026-12-16 18:45:00|2022-01-01 |Pop Up          |Pop Up                                                                                                      |2026-12-16 17:45:00|14   |3    |921        |588        |1509 |1577883       |
+|12682652|2M           |Al Massaiya  |56108       |11445309    |2026-12-16 21:10:00|2022-01-01 |Al Massaiya     |La campagne nationale de vaccination contre le Covid-19                                                     |2026-12-16 21:15:00|0    |1    |0          |28         |28   |1575059       |
+|12682581|2M           |Info Soir    |46134       |11445304    |2026-12-16 20:10:00|2022-01-01 |Info Soir       |NULL                                                                                                        |2026-12-16 20:15:00|1    |1    |164        |43         |207  |1574661       |
+|12682387|2M           |Addahira     |75931       |11445287    |2026-12-16 12:40:00|2022-01-01 |Addahira        |Covid-19: 2.034 nouveaux cas, plus de 2,99 millions de personnes ont reçu trois doses du vaccin             |2026-12-16 12:45:00|0    |1    |0          |48         |48   |1573928       |
+|12682601|2M           |Info Soir    |46134       |11445304    |2026-12-16 20:10:00|2022-01-01 |Info Soir       |NULL                                                                                                        |2026-12-16 20:15:00|2    |4    |27         |77         |104  |1574661       |
+|12682580|2M           |Info Soir    |46134       |11445304    |2026-12-16 20:10:00|2022-01-01 |Info Soir       |NULL                                                                                                        |2026-12-16 20:15:00|1    |1    |296        |76         |372  |1574661       |
+|12682419|2M           |Moujaz Riyadi|10291       |11445288    |2026-12-16 13:22:00|2022-01-01 |Al Moujaz Riyadi|Botola Pro D1 Inwi: classico AS FAR-Raja                                                                    |2026-12-16 13:30:00|2    |0    |89         |0          |89   |1577418       |
+|12682416|2M           |Moujaz Riyadi|10291       |11445288    |2026-12-16 13:22:00|2022-01-01 |Al Moujaz Riyadi|L'ancien international marocain Youssef Hadji                                                               |2026-12-16 13:30:00|3    |0    |269        |0          |269  |1577418       |
+|12682411|2M           |Moujaz Riyadi|10291       |11445288    |2026-12-16 13:22:00|2022-01-01 |Al Moujaz Riyadi|CAN-2021 : En préparation à Maamora, les Lions de l'Atlas reçoivent la visite d'une délégation ministérielle|2026-12-16 13:30:00|5    |0    |143        |0          |143  |1577418       |
+|12682584|2M           |Info Soir    |46134       |11445304    |2026-12-16 20:10:00|2022-01-01 |Info Soir       |NULL                                                                                                        |2026-12-16 20:15:00|3    |1    |72         |22         |94   |1574661       |
++--------+-------------+-------------+------------+------------+-------------------+-----------+----------------+------------------------------------------------------------------------------------------------------------+-------------------+-----+-----+-----------+-----------+-----+--------------+
+only showing top 10 rows
+
+
+=== Statistiques numériques ===
++-------+------------------+------------------+------------------+------------------+------------------+
+|summary|             homme|             femme|       duree_homme|       duree_femme|             duree|
++-------+------------------+------------------+------------------+------------------+------------------+
+|  count|              2731|              2731|              2731|              2731|              2731|
+|   mean|2.1775906261442697| 1.271329183449286|152.04174295129988| 91.80373489564262| 243.9249359209081|
+| stddev|2.3188089454269303|1.2212923370556892| 323.5618749197386|246.41500537201938|463.81169430051443|
+|    min|                 0|                 0|                 0|                 0|                11|
+|    max|                28|                20|              4779|              3155|              6358|
++-------+------------------+------------------+------------------+------------------+------------------+
+
+
+=== Valeurs nulles / vides par colonne ===
++---+-------------+-----+------------+------------+-----------------+-----------+---------+-------+---------------+-----+-----+-----------+-----------+-----+--------------+
+|id |titre_support|titre|programme_id|diffusion_id|diff_heure_prevue|publication|sur_titre|trad_fr|heure_diffusion|homme|femme|duree_homme|duree_femme|duree|identifiant_2m|
++---+-------------+-----+------------+------------+-----------------+-----------+---------+-------+---------------+-----+-----+-----------+-----------+-----+--------------+
+|0  |0            |0    |0           |0           |0                |0          |0        |1185   |0              |0    |0    |0          |0          |0    |0             |
++---+-------------+-----+------------+------------+-----------------+-----------+---------+-------+---------------+-----+-----+-----------+-----------+-----+--------------+
+
+
+=== Doublons sur id ===
+0
+
+=== Titres (top 20) ===
++---------------------+-----+
+|titre                |count|
++---------------------+-----+
+|Info Soir            |567  |
+|Addahira             |538  |
+|Al Massaiya          |532  |
+|Journal Amazigh      |329  |
+|Eco News             |222  |
+|Al Iqtissadia        |192  |
+|Moujaz Riyadi        |63   |
+|Que Du Sport         |59   |
+|Pop Up               |48   |
+|Kif Al Hal           |40   |
+|Sabahiyat 2M         |33   |
+|Nsawlou Tbib         |28   |
+|Sahtna Jmaii         |9    |
+|Kan Ya Makane        |9    |
+|Wach Fhamtouna ?     |9    |
+|Auto Moto            |9    |
+|Khir Lablad          |9    |
+|Al Barlamane Wa Nass |8    |
+|Maa Ramdani          |8    |
+|Confidences de Presse|4    |
++---------------------+-----+
+only showing top 20 rows
+
+
+=== Période couverte ===
++----------+----------+
+|     debut|       fin|
++----------+----------+
+|2022-01-01|2022-02-28|
++----------+----------+
+
+
+=== Contrôle : duree_homme + duree_femme = duree ? ===
++--------+----------+
+|coherent|incoherent|
++--------+----------+
+|    2648|        83|
++--------+----------+
+
+
+=== Intervenants et durées à zéro ===
++-----------------+----------+----------+----------+
+|aucun_intervenant|sans_femme|sans_homme|duree_zero|
++-----------------+----------+----------+----------+
+|                0|       602|       633|         0|
++-----------------+----------+----------+----------+
+
+
+=== Écart heure réelle - heure prévue (en minutes) ===
++---------+-----+
+|ecart_min|count|
++---------+-----+
+|      5.0| 1641|
+|      0.0|  340|
+|     -5.0|  147|
+|    -15.0|  103|
+|    -60.0|  102|
+|    -30.0|   59|
+|     10.0|   51|
+|    -10.0|   49|
+|    -21.0|   36|
+|      2.0|   35|
+|    -70.0|   32|
+|      4.0|   27|
+|      3.0|   18|
+|     15.0|   17|
+|    -40.0|   11|
++---------+-----+
+only showing top 15 rows
+
+
+=== Part de parole des femmes (hors duree = 0) ===
++-------+-------------------+
+|summary|        part_femmes|
++-------+-------------------+
+|  count|               2731|
+|   mean|0.44604153923501627|
+| stddev| 0.3802283270794745|
+|    min|                0.0|
+|    max|                1.0|
++-------+-------------------+
+

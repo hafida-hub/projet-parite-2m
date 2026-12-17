@@ -1,0 +1,115 @@
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+=== 1. Les 83 lignes incohérentes (duree != duree_homme + duree_femme) ===
++---------------+-----+-----+-----------+-----------+-----+----+
+|titre          |homme|femme|duree_homme|duree_femme|duree|diff|
++---------------+-----+-----+-----------+-----------+-----+----+
+|Journal Amazigh|1    |3    |16         |73         |91   |2   |
+|Al Iqtissadia  |0    |1    |0          |17         |18   |1   |
+|Moujaz Riyadi  |5    |1    |323        |196        |520  |1   |
+|Al Iqtissadia  |0    |1    |0          |37         |39   |2   |
+|Nsawlou Tbib   |1    |0    |185        |0          |186  |1   |
+|Sabahiyat 2M   |2    |5    |858        |1714       |2573 |1   |
+|Addahira       |4    |1    |225        |38         |273  |10  |
+|Nsawlou Tbib   |1    |0    |162        |0          |163  |1   |
+|Sabahiyat 2M   |0    |7    |0          |2644       |2645 |1   |
+|Kif Al Hal     |0    |2    |0          |505        |506  |1   |
+|Al Iqtissadia  |0    |1    |0          |22         |24   |2   |
+|Info Soir      |1    |0    |21         |0          |22   |1   |
+|Moujaz Riyadi  |13   |0    |580        |0          |583  |3   |
+|Que Du Sport   |5    |0    |191        |0          |193  |2   |
+|Al Massaiya    |5    |1    |94         |23         |118  |1   |
++---------------+-----+-----+-----------+-----------+-----+----+
+only showing top 15 rows
+
++---------------+-----+
+|titre          |count|
++---------------+-----+
+|Addahira       |18   |
+|Moujaz Riyadi  |10   |
+|Info Soir      |8    |
+|Kif Al Hal     |7    |
+|Sabahiyat 2M   |7    |
+|Pop Up         |7    |
+|Al Massaiya    |5    |
+|Al Iqtissadia  |5    |
+|Journal Amazigh|4    |
+|Que Du Sport   |4    |
++---------------+-----+
+only showing top 10 rows
+
+=== 2. Répartition de la part de parole des femmes ===
++-----------------------+-----+
+|tranche                |count|
++-----------------------+-----+
+|0 : aucune parole femme|602  |
+|100 : que des femmes   |606  |
+|[35% ; 65%]            |435  |
+|]0 ; 35%[              |795  |
+|]65% ; 100%[           |293  |
++-----------------------+-----+
+
+=== 3. Taille des diffusions ===
+diffusion_id distincts : 662
++---+-----------------+---+
+|min|              moy|max|
++---+-----------------+---+
+|  1|4.125377643504532| 14|
++---+-----------------+---+
+
+=== 4. Décalages horaires : valeurs < -45 min par titre ===
++----------------+---------+-----+
+|titre           |ecart_min|count|
++----------------+---------+-----+
+|Kif Al Hal      |-60      |38   |
+|Sabahiyat 2M    |-60      |33   |
+|Al Iqtissadia   |-70      |32   |
+|Nsawlou Tbib    |-60      |22   |
+|Nsawlou Tbib    |-57      |4    |
+|Wach Fhamtouna ?|-60      |4    |
+|Pop Up          |-60      |3    |
+|Al Massaiya     |-55      |2    |
+|Al Massaiya     |-60      |2    |
+|Al Iqtissadia   |-105     |2    |
+|Kif Al Hal      |-62      |1    |
+|Kif Al Hal      |-75      |1    |
+|Nsawlou Tbib    |-55      |1    |
++----------------+---------+-----+
+
+=== 5. Liste complète des titres (effectifs) ===
++--------------------------------------------+---+----------+---------+
+|titre                                       |n  |part_f_moy|duree_moy|
++--------------------------------------------+---+----------+---------+
+|Info Soir                                   |567|0.47      |150.0    |
+|Addahira                                    |538|0.56      |215.0    |
+|Al Massaiya                                 |532|0.31      |174.0    |
+|Journal Amazigh                             |329|0.24      |97.0     |
+|Eco News                                    |222|0.52      |37.0     |
+|Al Iqtissadia                               |192|0.94      |31.0     |
+|Moujaz Riyadi                               |63 |0.19      |440.0    |
+|Que Du Sport                                |59 |0.26      |239.0    |
+|Pop Up                                      |48 |0.31      |633.0    |
+|Kif Al Hal                                  |40 |0.66      |552.0    |
+|Sabahiyat 2M                                |33 |0.69      |2545.0   |
+|Nsawlou Tbib                                |28 |0.0       |195.0    |
+|Sahtna Jmaii                                |9  |0.44      |1584.0   |
+|Kan Ya Makane                               |9  |0.0       |1090.0   |
+|Wach Fhamtouna ?                            |9  |0.31      |1644.0   |
+|Auto Moto                                   |9  |1.0       |515.0    |
+|Khir Lablad                                 |9  |0.14      |978.0    |
+|Al Barlamane Wa Nass                        |8  |0.14      |1393.0   |
+|Maa Ramdani                                 |8  |0.1       |1873.0   |
+|Confidences de Presse                       |4  |0.0       |3611.0   |
+|2M Mag                                      |3  |0.21      |3312.0   |
+|Aynek Mizanek                               |2  |0.0       |1897.0   |
+|Pegasus, Les Dessous d'une Affaire          |1  |0.03      |3140.0   |
+|Moubacharatan Maakoum                       |1  |0.2       |3425.0   |
+|Chkoun Radi Yastatmer F Machroaai (Saison 2)|1  |0.25      |6358.0   |
+|Daif Khass                                  |1  |0.0       |4470.0   |
+|Al Milaf                                    |1  |0.57      |3368.0   |
+|On N'est Pas Obligé D'être D'accord         |1  |0.79      |3631.0   |
+|Nkouno Wadhine                              |1  |0.26      |4108.0   |
+|Capsule NARSA                               |1  |0.13      |329.0    |
+|Grand Angle                                 |1  |0.38      |4385.0   |
+|Kollona Abtal                               |1  |0.43      |3336.0   |
++--------------------------------------------+---+----------+---------+
+

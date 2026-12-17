@@ -1,0 +1,24 @@
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+=== Erreur du Random Forest selon le nombre d'intervenants (test) ===
++--------------------+----------------+---+-----+-----+-----------------+
+|scenario            |tranche         |n  |rmse |mae  |part_f_moy_reelle|
++--------------------+----------------+---+-----+-----+-----------------+
+|A_composition_connue|1_intervenant   |127|0.002|0.001|0.64             |
+|A_composition_connue|2-3_intervenants|130|0.163|0.111|0.35             |
+|A_composition_connue|4+_intervenants |226|0.128|0.095|0.36             |
+|B1_sans_composition |1_intervenant   |127|0.379|0.308|0.64             |
+|B1_sans_composition |2-3_intervenants|130|0.293|0.242|0.35             |
+|B1_sans_composition |4+_intervenants |226|0.24 |0.197|0.36             |
+|B2_duree_et_profil  |1_intervenant   |127|0.366|0.292|0.64             |
+|B2_duree_et_profil  |2-3_intervenants|130|0.287|0.235|0.35             |
+|B2_duree_et_profil  |4+_intervenants |226|0.236|0.195|0.36             |
++--------------------+----------------+---+-----+-----+-----------------+
+
+=== Scénario A : séquences mixtes (au moins 1 homme ET 1 femme) vs mécaniques ===
++----------------+---+-----+-----+
+|type            |n  |rmse |mae  |
++----------------+---+-----+-----+
+|mecanique_0_ou_1|202|0.002|0.001|
+|mixte           |281|0.159|0.128|
++----------------+---+-----+-----+
+

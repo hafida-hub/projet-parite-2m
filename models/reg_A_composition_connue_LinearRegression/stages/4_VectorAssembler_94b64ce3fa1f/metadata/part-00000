@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797467522203,"sparkVersion":"3.5.1","uid":"VectorAssembler_94b64ce3fa1f","paramMap":{"outputCol":"features","inputCols":["titre_groupe_v","creneau_v","jour_nom_v","homme","femme","part_intervenantes"]},"defaultParamMap":{"outputCol":"VectorAssembler_94b64ce3fa1f__output","handleInvalid":"error"}}

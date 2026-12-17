@@ -1,0 +1,25 @@
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+train : 2248 séquences | test : 483 séquences
+  fait : A_composition_connue / LinearRegression
+  fait : A_composition_connue / RandomForest
+  fait : A_composition_connue / GBT
+  fait : B1_sans_composition / LinearRegression
+  fait : B1_sans_composition / RandomForest
+  fait : B1_sans_composition / GBT
+  fait : B2_duree_et_profil / LinearRegression
+  fait : B2_duree_et_profil / RandomForest
+  fait : B2_duree_et_profil / GBT
+
+=== Résultats (test = diffusions jamais vues) ===
+Scénario               Modèle                          RMSE CV  RMSE test  MAE test  R2 test
+-                      Baseline : moyenne globale            -      0.371     0.330   -0.003
+-                      Baseline : moyenne par titre          -      0.334     0.276    0.187
+A_composition_connue   LinearRegression                  0.118      0.131     0.085    0.876
+A_composition_connue   RandomForest                      0.111      0.122     0.075    0.892
+A_composition_connue   GBT                               0.115      0.125     0.077    0.886
+B1_sans_composition    LinearRegression                  0.319      0.318     0.266    0.261
+B1_sans_composition    RandomForest                      0.295      0.296     0.238    0.359
+B1_sans_composition    GBT                               0.298      0.296     0.235    0.359
+B2_duree_et_profil     LinearRegression                  0.308      0.303     0.248    0.328
+B2_duree_et_profil     RandomForest                      0.293      0.289     0.231    0.390
+B2_duree_et_profil     GBT                               0.295      0.301     0.237    0.339

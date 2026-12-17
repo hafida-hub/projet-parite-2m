@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797469130577,"sparkVersion":"3.5.1","uid":"VectorAssembler_70378984568b","paramMap":{"outputCol":"features","inputCols":["titre_groupe_v","creneau_v","jour_nom_v","cluster_struct_v","log_nb_interv","log_duree"]},"defaultParamMap":{"outputCol":"VectorAssembler_70378984568b__output","handleInvalid":"error"}}

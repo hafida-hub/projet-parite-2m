@@ -1,0 +1,43 @@
+id;titre_support;titre;programme_id;diffusion_id;diff_heure_prevue;publication;sur_titre;trad_fr;heure_diffusion;homme;femme;duree_homme;duree_femme;duree;identifiant_2m
+12686961;2M;Wach Fhamtouna ?;42413;11445813;11:10:00;2022-01-02;Wach Fhamtouna ?;Wach Fhamtouna ?;11:10:00;2;2;704;965;1669;1578138
+12684143;2M;Sahtna Jmaii;10760;11445816;12:05:00;2022-01-02;Sahtna Jmaii;Service d'obstétrique et de gynécologie du CHU Hassan II;11:55:00;5;14;572;994;1566;1578124
+12684139;2M;Addahira;75931;11445819;12:40:00;2022-01-02;Addahira;Une fille qui entre dans le monde de la mécanique;12:45:00;3;2;75;262;337;1573928
+12684129;2M;Addahira;75931;11445819;12:40:00;2022-01-02;Addahira;L'agriculture dans la région du Salé;12:45:00;4;1;81;24;105;1573928
+12684140;2M;Addahira;75931;11445819;12:40:00;2022-01-02;Addahira;Province de Tinghir : Activités génératrices de revenus;12:45:00;2;3;40;85;125;1573928
+12684120;2M;Addahira;75931;11445819;12:40:00;2022-01-02;Addahira;Campagne de vaccination contre le coronavirus au Maroc;12:45:00;1;1;349;182;531;1573928
+12684141;2M;Addahira;75931;11445819;12:40:00;2022-01-02;Addahira;Entretien avec l'artiste Zohra Noujoum;12:45:00;3;2;154;788;942;1573928
+12684138;2M;Addahira;75931;11445819;12:40:00;2022-01-02;Addahira;Session de formation en échographie;12:45:00;2;3;67;55;122;1573928
+12684119;2M;Addahira;75931;11445819;12:40:00;2022-01-02;Addahira;Covid-19: Situation épidémiologique au Maroc;12:45:00;1;1;81;42;123;1573928
+12684133;2M;Addahira;75931;11445819;12:40:00;2022-01-02;Addahira;Saison de l'hiver;12:45:00;5;1;105;24;129;1573928
+12684142;2M;Moujaz Riyadi;10291;11445820;13:35:00;2022-01-02;Al Moujaz Arriyadi 13h40;Actualité sportive au Maroc ;13:40:00;4;1;307;88;395;1577418
+12687211;2M;Khir Lablad;69636;11445821;13:55:00;2022-01-02;Khir Lablad;Khir Lablad;13:55:00;6;0;876;0;876;1558556
+12683487;2M;Journal Amazigh;56109;11445823;15:25:00;2022-01-02;Journal Amazigh;;15:15:00;1;0;64;0;64;1576160
+12683457;2M;Journal Amazigh;56109;11445823;15:25:00;2022-01-02;Journal Amazigh;;15:15:00;2;2;49;25;74;1576160
+12683459;2M;Journal Amazigh;56109;11445823;15:25:00;2022-01-02;Journal Amazigh;;15:15:00;3;1;64;14;78;1576160
+12683482;2M;Journal Amazigh;56109;11445823;15:25:00;2022-01-02;Journal Amazigh;;15:15:00;3;1;70;21;91;1576160
+12683453;2M;Journal Amazigh;56109;11445823;15:25:00;2022-01-02;Journal Amazigh;;15:15:00;1;0;78;0;78;1576160
+12683478;2M;Journal Amazigh;56109;11445823;15:25:00;2022-01-02;Journal Amazigh;;15:15:00;1;3;16;73;91;1576160
+12683469;2M;Journal Amazigh;56109;11445823;15:25:00;2022-01-02;Journal Amazigh;;15:15:00;4;0;109;0;109;1576160
+12687514;2M;Nsawlou Tbib;59231;11445831;20:05:00;2022-01-02;Nsawlou Tbib;Nsawlou Tbib;19:05:00;1;0;156;0;156;1563259
+12683496;2M;Auto Moto;32213;11445829;19:10:00;2022-01-02;Auto Moto;;19:55:00;0;1;0;545;545;1544629
+12684204;2M;Info Soir;46134;11445832;20:10:00;2022-01-02;Info Soir;;20:15:00;0;1;0;38;38;1574661
+12683511;2M;Info Soir;46134;11445832;20:10:00;2022-01-02;Info Soir;;20:15:00;1;1;296;78;374;1574661
+12684183;2M;Info Soir;46134;11445832;20:10:00;2022-01-02;Info Soir;;20:15:00;5;1;55;16;71;1574661
+12683497;2M;Info Soir;46134;11445832;20:10:00;2022-01-02;Info Soir;;20:15:00;1;1;161;18;179;1574661
+12684203;2M;Info Soir;46134;11445832;20:10:00;2022-01-02;Info Soir;;20:15:00;0;1;0;31;31;1574661
+12683498;2M;Info Soir;46134;11445832;20:10:00;2022-01-02;Info Soir;;20:15:00;1;1;122;23;145;1574661
+12684192;2M;Info Soir;46134;11445832;20:10:00;2022-01-02;Info Soir;;20:15:00;2;3;27;62;89;1574661
+12684438;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;Hausse du prix de l'huile d'olive ;20:15:00;3;1;82;27;109;1575059
+12683500;2M;Info Soir;46134;11445832;20:10:00;2022-01-02;Info Soir;;20:15:00;2;3;23;81;104;1574661
+12683502;2M;Que Du Sport;21788;11445833;20:45:00;2022-01-02;Que Du Sport;;20:45:00;6;0;300;0;300;1577052
+12684278;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;Sur le chemin du retour de vacances ;21:15:00;5;2;94;35;129;1575059
+12684280;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;Journal du sport;21:15:00;1;1;239;57;296;1575059
+12684510;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;Session extraordinaire du Conseil régional de Drâa-Tafilalet;21:15:00;3;1;84;22;106;1575059
+12684500;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;La campagne nationale de vaccination contre le Covid-19;21:15:00;0;1;0;28;28;1575059
+12684525;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;Travaux d'une session de formation au profit des élus de la région Tanger Tétouan-Al Hoceima;21:15:00;1;4;25;102;127;1575059
+12684488;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;Des campagnes de vaccination contre le coronavirus dans les marchés hebdomadaires;21:15:00;4;2;81;30;111;1575059
+12684256;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya; Covid-19: 1.357 nouveaux cas, plus de 3 millions de personnes ont reçu trois doses du vaccin;21:15:00;2;1;338;87;425;1575059
+12684440;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;Sidi Boughaba .. un havre de paix;21:15:00;1;5;12;119;131;1575059
+12684443;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya;Sensibilisation à la sécurité routière;21:15:00;3;2;73;36;109;1575059
+12684261;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya; ONCF : AlBoraq passe à l’énergie verte;21:15:00;0;1;0;50;50;1575059
+12684259;2M;Al Massaiya;56108;11445837;21:10:00;2022-01-02;Al Massaiya; SM le Roi adresse un message de condoléances à la famille de feu Mohamed Sijilmassi;21:15:00;0;1;0;30;30;1575059

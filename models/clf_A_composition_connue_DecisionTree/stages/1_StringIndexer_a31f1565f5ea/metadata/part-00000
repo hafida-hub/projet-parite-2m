@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1797469064729,"sparkVersion":"3.5.1","uid":"StringIndexer_a31f1565f5ea","paramMap":{"outputCol":"creneau_i","inputCol":"creneau","handleInvalid":"keep"},"defaultParamMap":{"outputCol":"StringIndexer_a31f1565f5ea__output","stringOrderType":"frequencyDesc","handleInvalid":"error"}}

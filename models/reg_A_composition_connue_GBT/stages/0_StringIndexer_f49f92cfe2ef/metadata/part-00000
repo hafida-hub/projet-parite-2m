@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1797467625588,"sparkVersion":"3.5.1","uid":"StringIndexer_f49f92cfe2ef","paramMap":{"inputCol":"titre_groupe","outputCol":"titre_groupe_i","handleInvalid":"keep"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_f49f92cfe2ef__output","stringOrderType":"frequencyDesc"}}

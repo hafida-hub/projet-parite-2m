@@ -1,0 +1,23 @@
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+
+=== Choix de k : variante 'struct' (log_duree, log_nb_interv, heure) ===
+ k | coût (coude) | silhouette train | silhouette test
+ 2 |       4143.5 |            0.518 |           0.522
+ 3 |       2615.2 |            0.616 |           0.647
+ 4 |       2128.8 |            0.613 |           0.641
+ 5 |       1769.6 |            0.572 |           0.594
+ 6 |       1338.5 |            0.652 |           0.659
+ 7 |       1244.9 |            0.643 |           0.647
+ 8 |        850.2 |            0.706 |           0.727
+
+=== Choix de k : variante 'parite' (part_femmes, part_intervenantes, log_duree, log_nb_interv) ===
+ k | coût (coude) | silhouette train | silhouette test
+ 2 |       4537.1 |            0.669 |           0.639
+ 3 |       3177.9 |            0.559 |           0.547
+ 4 |       2546.7 |            0.563 |           0.554
+ 5 |       2016.9 |            0.536 |           0.522
+ 6 |       1769.9 |            0.524 |           0.529
+ 7 |       1471.3 |            0.577 |           0.586
+ 8 |       1268.1 |            0.587 |           0.598
+
+Choisis k puis relance : python spark_jobs/clustering.py --k-struct K1 --k-parite K2

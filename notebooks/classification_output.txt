@@ -1,0 +1,58 @@
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+Effectifs train : {'dominante_masculine': 1139, 'equilibre': 361, 'dominante_feminine': 748}
+  fait : A_composition_connue / LogisticRegression
+  fait : A_composition_connue / RandomForest
+
+Matrice de confusion A_composition_connue / RandomForest (lignes = réel, colonnes = prédit ; 0 dom. masculine, 1 équilibré, 2 dom. féminine)
++-----+---+---+---+
+|label|0.0|1.0|2.0|
++-----+---+---+---+
+|  0.0|177| 81|  0|
+|  1.0| 10| 62|  2|
+|  2.0|  1| 41|109|
++-----+---+---+---+
+
+  fait : A_composition_connue / DecisionTree
+  fait : B1_sans_composition / LogisticRegression
+  fait : B1_sans_composition / RandomForest
+
+Matrice de confusion B1_sans_composition / RandomForest (lignes = réel, colonnes = prédit ; 0 dom. masculine, 1 équilibré, 2 dom. féminine)
++-----+---+---+---+
+|label|0.0|1.0|2.0|
++-----+---+---+---+
+|  0.0|133|100| 25|
+|  1.0| 27| 44|  3|
+|  2.0| 32| 48| 71|
++-----+---+---+---+
+
+  fait : B1_sans_composition / DecisionTree
+  fait : B2_duree_et_profil / LogisticRegression
+  fait : B2_duree_et_profil / RandomForest
+
+Matrice de confusion B2_duree_et_profil / RandomForest (lignes = réel, colonnes = prédit ; 0 dom. masculine, 1 équilibré, 2 dom. féminine)
++-----+---+---+---+
+|label|0.0|1.0|2.0|
++-----+---+---+---+
+|  0.0|118|101| 39|
+|  1.0| 22| 50|  2|
+|  2.0| 24| 47| 80|
++-----+---+---+---+
+
+  fait : B2_duree_et_profil / DecisionTree
+
+=== Résultats (test = diffusions jamais vues) ===
+Scénario               Modèle                                    F1 CV  Accuracy  F1 pond.  F1 macro F1 équil.
+-                      Baseline : classe majoritaire                 -     0.534     0.372     0.232     0.000
+-                      Baseline : classe majoritaire par titre       -     0.573     0.517     0.387     0.000
+A_composition_connue   Régression RF seuillée                        -     0.768     0.789     0.725     0.465
+B1_sans_composition    Régression RF seuillée                        -     0.520     0.563     0.488     0.251
+B2_duree_et_profil     Régression RF seuillée                        -     0.553     0.591     0.514     0.267
+A_composition_connue   LogisticRegression                        0.798     0.758     0.786     0.730     0.504
+A_composition_connue   RandomForest                              0.791     0.720     0.758     0.702     0.481
+A_composition_connue   DecisionTree                              0.769     0.708     0.748     0.693     0.474
+B1_sans_composition    LogisticRegression                        0.537     0.493     0.515     0.473     0.325
+B1_sans_composition    RandomForest                              0.570     0.513     0.544     0.497     0.331
+B1_sans_composition    DecisionTree                              0.550     0.499     0.534     0.508     0.351
+B2_duree_et_profil     LogisticRegression                        0.551     0.505     0.528     0.495     0.372
+B2_duree_et_profil     RandomForest                              0.572     0.513     0.539     0.505     0.368
+B2_duree_et_profil     DecisionTree                              0.554     0.540     0.573     0.538     0.375
